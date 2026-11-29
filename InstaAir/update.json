@@ -1,8 +1,8 @@
 
 {
   "enabled": true,
-  "versionCode": 2,
-  "versionName": "1.1",
+  "versionCode": 1,
+  "versionName": "1.0",
   "title": "InstaAir Update",
   "changelog": "• Fixed Liquid Glass lag on Android 13–15+\n• Fixed profile crash in chat screen\n• Added call audio recording & chat bubbles\n• Added multiple message selection\n• Added Story bulk download & full song downloads\n• Added Story text extraction & copying\n• Added simultaneous downloads\n• Added caption expansion for posts & Reels\n• Added more privacy & customization options\n• Improved foldable device support\n• Added Deep Search in settings",
   "webUrl": "https://t.me/instaairofficial/19",
