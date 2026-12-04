@@ -5,7 +5,7 @@
   "title": "InstaAir v1.4 Fixed Update",
   "changelog": "• Mandatory clean installation: Uninstall the previous InstaAir version before installing v1.3\n• Reorganized settings with a new tab-based filter system\n• Fixed multiple random crashes\n• Improved overall app stability\n• Important: Do not use or restore any previous backup files\n• Updated backup files will be provided shortly\n• Further Liquid Glass fixes and enhancements\n• Liquid Glass performance may vary depending on your Android version, CPU, and GPU",
   "webUrl": "https://t.me/instaairofficial/19",
-  "downloadUrl": "https://t.me/instaairofficial/22",
+  "downloadUrl": "https://t.me/instaairofficial/24",
   "webButtonText": "Download",
   "showTime": true,
   "checkIntervalHours": 0.0,
