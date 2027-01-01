@@ -3,7 +3,7 @@
   "versionCode": 10,
   "versionName": "1.7",
   "title": "InstaAir v1.7 ",
-  "changelog": "• Mandatory clean installation: Uninstall the previous InstaAir version before installing v1.5\n• Reorganized settings with a new tab-based filter system\n• Fixed multiple random crashes\n• Improved overall app stability\n• Important: Do not use or restore any previous backup files\n• Updated backup files will be provided shortly\n• Further Liquid Glass fixes and enhancements\n• Liquid Glass performance may vary depending on your Android version, CPU, and GPU",
+  "changelog": "• Updated Instagram base to v460.0.0.45.74 with improved stability\n• Upgraded Liquid Glass: faster tab switching, tap bounce, height/width sliders & glass sheets/dialogs\n• Cleaner iOS-style Home header blur & Reels look across Home, Explore & Profile\n• Added full-screen System & Storage page, Extra Air menu & upgraded Settings Search highlight\n• New .air backup export with support for importing both .air & .json files\n• Simplified profile Follows you label, moved Call Recording to Power Tools & added Media Saver options\n• Fixed deleted messages, Hide Suggested Reels, Instants downloads, QuickSnap & startup crashes\n• Removed Unfollower Tracker, separate Profiles page, hidden pages & duplicate settings",
   "webUrl": "https://t.me/+qMuTVwHPiAljMDk1",
   "downloadUrl": "https://t.me/+qMuTVwHPiAljMDk1",
   "webButtonText": "Download",
